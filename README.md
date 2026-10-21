@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Suyash Thanage — a 3rd-year IT Engineering student who loves building real-world web projects and sharpening problem-solving skills. Currently exploring full-stack development and DSA, and always excited to learn and collaborate 🚀
+👋 Hi, I’m Suyash Thanage — a 4th-year IT Engineering student who loves building real-world web projects and sharpening problem-solving skills. Currently exploring full-stack development and DSA, and always excited to learn and collaborate 🚀
 
 
 ## 🌐 Socials:
